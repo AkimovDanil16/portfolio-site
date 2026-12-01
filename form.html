@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти | Зв'яжіться зі мною</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Контакти</h1>
+    <p>Зв'яжіться зі мною</p>
+  </header>
+
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="info.html">About</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="form.html">Contacts</a>
+  </nav>
+
+  <main class="contacts-page">
+    <div class="contacts-layout">
+      <div class="email-card">
+        <p class="email-intro">Ви можете зв'язатися зі мною через соціальні мережі або електронну пошту, вказану нижче:</p>
+        <a href="mailto:adakimov799@gmail.com" class="email-link">
+          <span class="email-label">Електронна пошта:</span>
+          <span class="email-address">adakimov799@gmail.com</span>
+        </a>
+      </div>
+
+      <form class="simple-form" action="#" method="post">
+        <h3>Написати повідомлення</h3>
+
+        <label for="user-name">Ім'я</label>
+        <input type="text" id="user-name" name="name" placeholder="Введіть ваше ім'я" required>
+
+        <label for="user-email">Пошта</label>
+        <input type="email" id="user-email" name="email" placeholder="example@gmail.com" required>
+
+        <label for="user-msg">Повідомлення</label>
+        <textarea id="user-msg" name="message" rows="4" placeholder="Текст повідомлення..." required></textarea>
+
+        <button type="submit">Надіслати</button>
+      </form>
+    </div>
+  </main>
+</body>
+<footer class="site-footer">
+  <p>© 2026 Акимов Даниїл — 22 іст</p>
+  <a href="mailto:adakimov799@gmail.com">adakimov799@gmail.com</a>
+</footer>
+</html>
